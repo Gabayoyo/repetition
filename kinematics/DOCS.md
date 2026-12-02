@@ -59,3 +59,16 @@ Then source things
 ros2 launch kinematics_package custom_arm.launch.py use_sim:=true
 
 Then can make changes to URDF
+
+
+
+
+
+# Running:
+
+On munna:
+ros2 launch kinematics_package custom_arm.launch.py use_sim:=true
+
+On mozart:
+ros2 launch kinematics_package custom_arm.launch.py use_control:=false use_rviz:=true 2>/dev/null
+
